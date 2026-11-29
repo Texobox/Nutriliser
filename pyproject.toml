@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nutriliser"
+version = "0.1.0"
+description = "Country-configurable fertilisation planning, compliance checking, records and soil-health decision support, configurable per jurisdiction."
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.10"
+dependencies = ["pydantic>=2", "pyyaml>=6", "fastapi>=0.110"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "httpx>=0.27", "uvicorn>=0.29"]
+stac = ["pystac-client>=0.7"]
+datacube = ["datacube"]
+mqtt = ["paho-mqtt>=2"]
+
+[project.scripts]
+nutriliser-demo = "nutriliser.demo:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

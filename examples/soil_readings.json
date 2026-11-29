@@ -1,0 +1,1058 @@
+{
+ "P-001": [
+  {
+   "date": "2027-03-01",
+   "soil_moisture_pct": 15.8,
+   "soil_temp_c": 3.0
+  },
+  {
+   "date": "2027-03-02",
+   "soil_moisture_pct": 33.4,
+   "soil_temp_c": 1.4
+  },
+  {
+   "date": "2027-03-03",
+   "soil_moisture_pct": 25.9,
+   "soil_temp_c": 2.2
+  },
+  {
+   "date": "2027-03-04",
+   "soil_moisture_pct": 30.2,
+   "soil_temp_c": 3.4
+  },
+  {
+   "date": "2027-03-05",
+   "soil_moisture_pct": 14.6,
+   "soil_temp_c": 1.3
+  },
+  {
+   "date": "2027-03-06",
+   "soil_moisture_pct": 35.4,
+   "soil_temp_c": 2.7
+  },
+  {
+   "date": "2027-03-07",
+   "soil_moisture_pct": 33.3,
+   "soil_temp_c": 1.6
+  },
+  {
+   "date": "2027-03-08",
+   "soil_moisture_pct": 24.5,
+   "soil_temp_c": 3.9
+  },
+  {
+   "date": "2027-03-09",
+   "soil_moisture_pct": 18.4,
+   "soil_temp_c": 4.8
+  },
+  {
+   "date": "2027-03-10",
+   "soil_moisture_pct": 37.2,
+   "soil_temp_c": 2.2
+  },
+  {
+   "date": "2027-03-11",
+   "soil_moisture_pct": 12.7,
+   "soil_temp_c": 3.9
+  },
+  {
+   "date": "2027-03-12",
+   "soil_moisture_pct": 38.3,
+   "soil_temp_c": 3.6
+  },
+  {
+   "date": "2027-03-13",
+   "soil_moisture_pct": 18.1,
+   "soil_temp_c": 3.9
+  },
+  {
+   "date": "2027-03-14",
+   "soil_moisture_pct": 12.8,
+   "soil_temp_c": 3.5
+  },
+  {
+   "date": "2027-03-15",
+   "soil_moisture_pct": 24.3,
+   "soil_temp_c": 4.5
+  },
+  {
+   "date": "2027-03-16",
+   "soil_moisture_pct": 18.5,
+   "soil_temp_c": 3.9
+  },
+  {
+   "date": "2027-03-17",
+   "soil_moisture_pct": 18.1,
+   "soil_temp_c": 4.8
+  },
+  {
+   "date": "2027-03-18",
+   "soil_moisture_pct": 20.1,
+   "soil_temp_c": 3.6
+  },
+  {
+   "date": "2027-03-19",
+   "soil_moisture_pct": 35.5,
+   "soil_temp_c": 5.4
+  },
+  {
+   "date": "2027-03-20",
+   "soil_moisture_pct": 30.0,
+   "soil_temp_c": 4.5
+  },
+  {
+   "date": "2027-03-21",
+   "soil_moisture_pct": 39.8,
+   "soil_temp_c": 6.7
+  },
+  {
+   "date": "2027-03-22",
+   "soil_moisture_pct": 15.4,
+   "soil_temp_c": 5.3
+  },
+  {
+   "date": "2027-03-23",
+   "soil_moisture_pct": 32.2,
+   "soil_temp_c": 6.6
+  },
+  {
+   "date": "2027-03-24",
+   "soil_moisture_pct": 38.2,
+   "soil_temp_c": 5.9
+  },
+  {
+   "date": "2027-03-25",
+   "soil_moisture_pct": 35.2,
+   "soil_temp_c": 6.8
+  },
+  {
+   "date": "2027-03-26",
+   "soil_moisture_pct": 20.5,
+   "soil_temp_c": 6.8
+  },
+  {
+   "date": "2027-03-27",
+   "soil_moisture_pct": 36.7,
+   "soil_temp_c": 7.7
+  },
+  {
+   "date": "2027-03-28",
+   "soil_moisture_pct": 26.1,
+   "soil_temp_c": 7.1
+  },
+  {
+   "date": "2027-03-29",
+   "soil_moisture_pct": 13.0,
+   "soil_temp_c": 6.3
+  },
+  {
+   "date": "2027-03-30",
+   "soil_moisture_pct": 34.3,
+   "soil_temp_c": 7.0
+  },
+  {
+   "date": "2027-03-31",
+   "soil_moisture_pct": 16.8,
+   "soil_temp_c": 7.5
+  },
+  {
+   "date": "2027-04-01",
+   "soil_moisture_pct": 31.7,
+   "soil_temp_c": 8.1
+  },
+  {
+   "date": "2027-04-02",
+   "soil_moisture_pct": 22.5,
+   "soil_temp_c": 7.6
+  },
+  {
+   "date": "2027-04-03",
+   "soil_moisture_pct": 26.2,
+   "soil_temp_c": 8.8
+  },
+  {
+   "date": "2027-04-04",
+   "soil_moisture_pct": 26.6,
+   "soil_temp_c": 7.8
+  },
+  {
+   "date": "2027-04-05",
+   "soil_moisture_pct": 25.7,
+   "soil_temp_c": 6.9
+  },
+  {
+   "date": "2027-04-06",
+   "soil_moisture_pct": 13.2,
+   "soil_temp_c": 9.1
+  },
+  {
+   "date": "2027-04-07",
+   "soil_moisture_pct": 39.5,
+   "soil_temp_c": 8.9
+  },
+  {
+   "date": "2027-04-08",
+   "soil_moisture_pct": 23.0,
+   "soil_temp_c": 7.9
+  },
+  {
+   "date": "2027-04-09",
+   "soil_moisture_pct": 26.1,
+   "soil_temp_c": 10.5
+  },
+  {
+   "date": "2027-04-10",
+   "soil_moisture_pct": 33.6,
+   "soil_temp_c": 9.3
+  },
+  {
+   "date": "2027-04-11",
+   "soil_moisture_pct": 36.1,
+   "soil_temp_c": 8.6
+  },
+  {
+   "date": "2027-04-12",
+   "soil_moisture_pct": 26.4,
+   "soil_temp_c": 10.9
+  },
+  {
+   "date": "2027-04-13",
+   "soil_moisture_pct": 28.2,
+   "soil_temp_c": 9.6
+  },
+  {
+   "date": "2027-04-14",
+   "soil_moisture_pct": 19.5,
+   "soil_temp_c": 10.1
+  },
+  {
+   "date": "2027-04-15",
+   "soil_moisture_pct": 38.8,
+   "soil_temp_c": 8.6
+  },
+  {
+   "date": "2027-04-16",
+   "soil_moisture_pct": 33.9,
+   "soil_temp_c": 11.2
+  },
+  {
+   "date": "2027-04-17",
+   "soil_moisture_pct": 36.8,
+   "soil_temp_c": 11.2
+  },
+  {
+   "date": "2027-04-18",
+   "soil_moisture_pct": 34.7,
+   "soil_temp_c": 10.7
+  },
+  {
+   "date": "2027-04-19",
+   "soil_moisture_pct": 27.7,
+   "soil_temp_c": 10.6
+  },
+  {
+   "date": "2027-04-20",
+   "soil_moisture_pct": 13.6,
+   "soil_temp_c": 12.1
+  },
+  {
+   "date": "2027-04-21",
+   "soil_moisture_pct": 28.0,
+   "soil_temp_c": 10.3
+  },
+  {
+   "date": "2027-04-22",
+   "soil_moisture_pct": 26.1,
+   "soil_temp_c": 11.3
+  },
+  {
+   "date": "2027-04-23",
+   "soil_moisture_pct": 22.0,
+   "soil_temp_c": 11.1
+  },
+  {
+   "date": "2027-04-24",
+   "soil_moisture_pct": 27.1,
+   "soil_temp_c": 12.1
+  },
+  {
+   "date": "2027-04-25",
+   "soil_moisture_pct": 29.1,
+   "soil_temp_c": 11.8
+  },
+  {
+   "date": "2027-04-26",
+   "soil_moisture_pct": 12.8,
+   "soil_temp_c": 11.3
+  },
+  {
+   "date": "2027-04-27",
+   "soil_moisture_pct": 17.0,
+   "soil_temp_c": 12.5
+  },
+  {
+   "date": "2027-04-28",
+   "soil_moisture_pct": 36.1,
+   "soil_temp_c": 13.3
+  },
+  {
+   "date": "2027-04-29",
+   "soil_moisture_pct": 34.3,
+   "soil_temp_c": 13.6
+  },
+  {
+   "date": "2027-04-30",
+   "soil_moisture_pct": 19.1,
+   "soil_temp_c": 13.8
+  },
+  {
+   "date": "2027-05-01",
+   "soil_moisture_pct": 30.8,
+   "soil_temp_c": 11.7
+  },
+  {
+   "date": "2027-05-02",
+   "soil_moisture_pct": 12.5,
+   "soil_temp_c": 11.7
+  },
+  {
+   "date": "2027-05-03",
+   "soil_moisture_pct": 33.2,
+   "soil_temp_c": 12.6
+  },
+  {
+   "date": "2027-05-04",
+   "soil_moisture_pct": 15.1,
+   "soil_temp_c": 13.9
+  },
+  {
+   "date": "2027-05-05",
+   "soil_moisture_pct": 21.6,
+   "soil_temp_c": 12.4
+  },
+  {
+   "date": "2027-05-06",
+   "soil_moisture_pct": 16.5,
+   "soil_temp_c": 14.0
+  },
+  {
+   "date": "2027-05-07",
+   "soil_moisture_pct": 16.7,
+   "soil_temp_c": 13.4
+  },
+  {
+   "date": "2027-05-08",
+   "soil_moisture_pct": 31.9,
+   "soil_temp_c": 14.1
+  },
+  {
+   "date": "2027-05-09",
+   "soil_moisture_pct": 21.0,
+   "soil_temp_c": 14.3
+  }
+ ],
+ "P-002": [
+  {
+   "date": "2027-03-01",
+   "soil_moisture_pct": 12.7,
+   "soil_temp_c": 1.7
+  },
+  {
+   "date": "2027-03-02",
+   "soil_moisture_pct": 23.8,
+   "soil_temp_c": 1.2
+  },
+  {
+   "date": "2027-03-03",
+   "soil_moisture_pct": 15.0,
+   "soil_temp_c": 3.6
+  },
+  {
+   "date": "2027-03-04",
+   "soil_moisture_pct": 26.3,
+   "soil_temp_c": 1.7
+  },
+  {
+   "date": "2027-03-05",
+   "soil_moisture_pct": 29.0,
+   "soil_temp_c": 3.7
+  },
+  {
+   "date": "2027-03-06",
+   "soil_moisture_pct": 12.6,
+   "soil_temp_c": 1.5
+  },
+  {
+   "date": "2027-03-07",
+   "soil_moisture_pct": 16.1,
+   "soil_temp_c": 3.7
+  },
+  {
+   "date": "2027-03-08",
+   "soil_moisture_pct": 16.5,
+   "soil_temp_c": 3.9
+  },
+  {
+   "date": "2027-03-09",
+   "soil_moisture_pct": 31.0,
+   "soil_temp_c": 3.6
+  },
+  {
+   "date": "2027-03-10",
+   "soil_moisture_pct": 18.2,
+   "soil_temp_c": 5.0
+  },
+  {
+   "date": "2027-03-11",
+   "soil_moisture_pct": 34.3,
+   "soil_temp_c": 3.8
+  },
+  {
+   "date": "2027-03-12",
+   "soil_moisture_pct": 18.2,
+   "soil_temp_c": 4.4
+  },
+  {
+   "date": "2027-03-13",
+   "soil_moisture_pct": 23.1,
+   "soil_temp_c": 4.4
+  },
+  {
+   "date": "2027-03-14",
+   "soil_moisture_pct": 21.0,
+   "soil_temp_c": 4.7
+  },
+  {
+   "date": "2027-03-15",
+   "soil_moisture_pct": 13.6,
+   "soil_temp_c": 3.9
+  },
+  {
+   "date": "2027-03-16",
+   "soil_moisture_pct": 39.1,
+   "soil_temp_c": 5.8
+  },
+  {
+   "date": "2027-03-17",
+   "soil_moisture_pct": 20.6,
+   "soil_temp_c": 6.0
+  },
+  {
+   "date": "2027-03-18",
+   "soil_moisture_pct": 20.7,
+   "soil_temp_c": 6.4
+  },
+  {
+   "date": "2027-03-19",
+   "soil_moisture_pct": 32.8,
+   "soil_temp_c": 5.0
+  },
+  {
+   "date": "2027-03-20",
+   "soil_moisture_pct": 19.1,
+   "soil_temp_c": 3.9
+  },
+  {
+   "date": "2027-03-21",
+   "soil_moisture_pct": 36.6,
+   "soil_temp_c": 4.2
+  },
+  {
+   "date": "2027-03-22",
+   "soil_moisture_pct": 34.9,
+   "soil_temp_c": 7.2
+  },
+  {
+   "date": "2027-03-23",
+   "soil_moisture_pct": 28.0,
+   "soil_temp_c": 5.0
+  },
+  {
+   "date": "2027-03-24",
+   "soil_moisture_pct": 36.3,
+   "soil_temp_c": 7.6
+  },
+  {
+   "date": "2027-03-25",
+   "soil_moisture_pct": 31.7,
+   "soil_temp_c": 6.3
+  },
+  {
+   "date": "2027-03-26",
+   "soil_moisture_pct": 22.6,
+   "soil_temp_c": 6.0
+  },
+  {
+   "date": "2027-03-27",
+   "soil_moisture_pct": 17.8,
+   "soil_temp_c": 7.2
+  },
+  {
+   "date": "2027-03-28",
+   "soil_moisture_pct": 24.1,
+   "soil_temp_c": 5.9
+  },
+  {
+   "date": "2027-03-29",
+   "soil_moisture_pct": 14.9,
+   "soil_temp_c": 7.5
+  },
+  {
+   "date": "2027-03-30",
+   "soil_moisture_pct": 20.3,
+   "soil_temp_c": 7.2
+  },
+  {
+   "date": "2027-03-31",
+   "soil_moisture_pct": 21.1,
+   "soil_temp_c": 8.5
+  },
+  {
+   "date": "2027-04-01",
+   "soil_moisture_pct": 37.2,
+   "soil_temp_c": 6.1
+  },
+  {
+   "date": "2027-04-02",
+   "soil_moisture_pct": 17.6,
+   "soil_temp_c": 7.2
+  },
+  {
+   "date": "2027-04-03",
+   "soil_moisture_pct": 39.6,
+   "soil_temp_c": 8.8
+  },
+  {
+   "date": "2027-04-04",
+   "soil_moisture_pct": 21.5,
+   "soil_temp_c": 7.3
+  },
+  {
+   "date": "2027-04-05",
+   "soil_moisture_pct": 30.9,
+   "soil_temp_c": 9.3
+  },
+  {
+   "date": "2027-04-06",
+   "soil_moisture_pct": 38.1,
+   "soil_temp_c": 8.0
+  },
+  {
+   "date": "2027-04-07",
+   "soil_moisture_pct": 36.7,
+   "soil_temp_c": 9.2
+  },
+  {
+   "date": "2027-04-08",
+   "soil_moisture_pct": 25.6,
+   "soil_temp_c": 10.3
+  },
+  {
+   "date": "2027-04-09",
+   "soil_moisture_pct": 18.6,
+   "soil_temp_c": 9.7
+  },
+  {
+   "date": "2027-04-10",
+   "soil_moisture_pct": 14.4,
+   "soil_temp_c": 8.2
+  },
+  {
+   "date": "2027-04-11",
+   "soil_moisture_pct": 37.5,
+   "soil_temp_c": 8.5
+  },
+  {
+   "date": "2027-04-12",
+   "soil_moisture_pct": 33.3,
+   "soil_temp_c": 9.9
+  },
+  {
+   "date": "2027-04-13",
+   "soil_moisture_pct": 35.6,
+   "soil_temp_c": 9.3
+  },
+  {
+   "date": "2027-04-14",
+   "soil_moisture_pct": 21.5,
+   "soil_temp_c": 9.3
+  },
+  {
+   "date": "2027-04-15",
+   "soil_moisture_pct": 36.3,
+   "soil_temp_c": 10.4
+  },
+  {
+   "date": "2027-04-16",
+   "soil_moisture_pct": 38.7,
+   "soil_temp_c": 11.4
+  },
+  {
+   "date": "2027-04-17",
+   "soil_moisture_pct": 15.8,
+   "soil_temp_c": 10.6
+  },
+  {
+   "date": "2027-04-18",
+   "soil_moisture_pct": 14.9,
+   "soil_temp_c": 9.3
+  },
+  {
+   "date": "2027-04-19",
+   "soil_moisture_pct": 14.0,
+   "soil_temp_c": 11.9
+  },
+  {
+   "date": "2027-04-20",
+   "soil_moisture_pct": 34.1,
+   "soil_temp_c": 12.0
+  },
+  {
+   "date": "2027-04-21",
+   "soil_moisture_pct": 21.5,
+   "soil_temp_c": 11.5
+  },
+  {
+   "date": "2027-04-22",
+   "soil_moisture_pct": 33.9,
+   "soil_temp_c": 11.0
+  },
+  {
+   "date": "2027-04-23",
+   "soil_moisture_pct": 28.0,
+   "soil_temp_c": 10.7
+  },
+  {
+   "date": "2027-04-24",
+   "soil_moisture_pct": 14.3,
+   "soil_temp_c": 11.0
+  },
+  {
+   "date": "2027-04-25",
+   "soil_moisture_pct": 36.9,
+   "soil_temp_c": 12.1
+  },
+  {
+   "date": "2027-04-26",
+   "soil_moisture_pct": 37.9,
+   "soil_temp_c": 12.0
+  },
+  {
+   "date": "2027-04-27",
+   "soil_moisture_pct": 19.8,
+   "soil_temp_c": 13.1
+  },
+  {
+   "date": "2027-04-28",
+   "soil_moisture_pct": 35.2,
+   "soil_temp_c": 11.0
+  },
+  {
+   "date": "2027-04-29",
+   "soil_moisture_pct": 30.8,
+   "soil_temp_c": 11.4
+  },
+  {
+   "date": "2027-04-30",
+   "soil_moisture_pct": 15.2,
+   "soil_temp_c": 14.0
+  },
+  {
+   "date": "2027-05-01",
+   "soil_moisture_pct": 13.1,
+   "soil_temp_c": 12.2
+  },
+  {
+   "date": "2027-05-02",
+   "soil_moisture_pct": 39.7,
+   "soil_temp_c": 12.9
+  },
+  {
+   "date": "2027-05-03",
+   "soil_moisture_pct": 15.2,
+   "soil_temp_c": 12.3
+  },
+  {
+   "date": "2027-05-04",
+   "soil_moisture_pct": 18.8,
+   "soil_temp_c": 14.3
+  },
+  {
+   "date": "2027-05-05",
+   "soil_moisture_pct": 14.9,
+   "soil_temp_c": 14.9
+  },
+  {
+   "date": "2027-05-06",
+   "soil_moisture_pct": 22.6,
+   "soil_temp_c": 15.3
+  },
+  {
+   "date": "2027-05-07",
+   "soil_moisture_pct": 37.5,
+   "soil_temp_c": 13.4
+  },
+  {
+   "date": "2027-05-08",
+   "soil_moisture_pct": 19.1,
+   "soil_temp_c": 14.2
+  },
+  {
+   "date": "2027-05-09",
+   "soil_moisture_pct": 14.8,
+   "soil_temp_c": 14.9
+  }
+ ],
+ "P-003": [
+  {
+   "date": "2027-03-01",
+   "soil_moisture_pct": 13.1,
+   "soil_temp_c": 0.5
+  },
+  {
+   "date": "2027-03-02",
+   "soil_moisture_pct": 39.5,
+   "soil_temp_c": 1.6
+  },
+  {
+   "date": "2027-03-03",
+   "soil_moisture_pct": 28.7,
+   "soil_temp_c": 2.2
+  },
+  {
+   "date": "2027-03-04",
+   "soil_moisture_pct": 20.8,
+   "soil_temp_c": 1.2
+  },
+  {
+   "date": "2027-03-05",
+   "soil_moisture_pct": 37.6,
+   "soil_temp_c": 4.1
+  },
+  {
+   "date": "2027-03-06",
+   "soil_moisture_pct": 39.2,
+   "soil_temp_c": 1.7
+  },
+  {
+   "date": "2027-03-07",
+   "soil_moisture_pct": 18.0,
+   "soil_temp_c": 3.4
+  },
+  {
+   "date": "2027-03-08",
+   "soil_moisture_pct": 39.4,
+   "soil_temp_c": 3.4
+  },
+  {
+   "date": "2027-03-09",
+   "soil_moisture_pct": 31.3,
+   "soil_temp_c": 3.9
+  },
+  {
+   "date": "2027-03-10",
+   "soil_moisture_pct": 19.3,
+   "soil_temp_c": 3.7
+  },
+  {
+   "date": "2027-03-11",
+   "soil_moisture_pct": 20.6,
+   "soil_temp_c": 3.0
+  },
+  {
+   "date": "2027-03-12",
+   "soil_moisture_pct": 14.3,
+   "soil_temp_c": 3.3
+  },
+  {
+   "date": "2027-03-13",
+   "soil_moisture_pct": 39.5,
+   "soil_temp_c": 4.0
+  },
+  {
+   "date": "2027-03-14",
+   "soil_moisture_pct": 30.3,
+   "soil_temp_c": 4.8
+  },
+  {
+   "date": "2027-03-15",
+   "soil_moisture_pct": 38.3,
+   "soil_temp_c": 4.2
+  },
+  {
+   "date": "2027-03-16",
+   "soil_moisture_pct": 20.6,
+   "soil_temp_c": 4.2
+  },
+  {
+   "date": "2027-03-17",
+   "soil_moisture_pct": 20.9,
+   "soil_temp_c": 5.9
+  },
+  {
+   "date": "2027-03-18",
+   "soil_moisture_pct": 37.0,
+   "soil_temp_c": 4.5
+  },
+  {
+   "date": "2027-03-19",
+   "soil_moisture_pct": 21.4,
+   "soil_temp_c": 5.4
+  },
+  {
+   "date": "2027-03-20",
+   "soil_moisture_pct": 28.2,
+   "soil_temp_c": 5.7
+  },
+  {
+   "date": "2027-03-21",
+   "soil_moisture_pct": 18.9,
+   "soil_temp_c": 4.2
+  },
+  {
+   "date": "2027-03-22",
+   "soil_moisture_pct": 18.8,
+   "soil_temp_c": 4.5
+  },
+  {
+   "date": "2027-03-23",
+   "soil_moisture_pct": 27.4,
+   "soil_temp_c": 4.7
+  },
+  {
+   "date": "2027-03-24",
+   "soil_moisture_pct": 14.1,
+   "soil_temp_c": 6.5
+  },
+  {
+   "date": "2027-03-25",
+   "soil_moisture_pct": 20.1,
+   "soil_temp_c": 7.2
+  },
+  {
+   "date": "2027-03-26",
+   "soil_moisture_pct": 25.8,
+   "soil_temp_c": 7.6
+  },
+  {
+   "date": "2027-03-27",
+   "soil_moisture_pct": 16.3,
+   "soil_temp_c": 6.7
+  },
+  {
+   "date": "2027-03-28",
+   "soil_moisture_pct": 34.3,
+   "soil_temp_c": 5.6
+  },
+  {
+   "date": "2027-03-29",
+   "soil_moisture_pct": 38.6,
+   "soil_temp_c": 6.1
+  },
+  {
+   "date": "2027-03-30",
+   "soil_moisture_pct": 33.7,
+   "soil_temp_c": 8.7
+  },
+  {
+   "date": "2027-03-31",
+   "soil_moisture_pct": 35.0,
+   "soil_temp_c": 6.9
+  },
+  {
+   "date": "2027-04-01",
+   "soil_moisture_pct": 15.0,
+   "soil_temp_c": 7.6
+  },
+  {
+   "date": "2027-04-02",
+   "soil_moisture_pct": 37.7,
+   "soil_temp_c": 7.1
+  },
+  {
+   "date": "2027-04-03",
+   "soil_moisture_pct": 37.0,
+   "soil_temp_c": 6.9
+  },
+  {
+   "date": "2027-04-04",
+   "soil_moisture_pct": 37.5,
+   "soil_temp_c": 6.7
+  },
+  {
+   "date": "2027-04-05",
+   "soil_moisture_pct": 20.8,
+   "soil_temp_c": 9.5
+  },
+  {
+   "date": "2027-04-06",
+   "soil_moisture_pct": 34.5,
+   "soil_temp_c": 9.7
+  },
+  {
+   "date": "2027-04-07",
+   "soil_moisture_pct": 35.5,
+   "soil_temp_c": 9.4
+  },
+  {
+   "date": "2027-04-08",
+   "soil_moisture_pct": 31.3,
+   "soil_temp_c": 7.9
+  },
+  {
+   "date": "2027-04-09",
+   "soil_moisture_pct": 24.1,
+   "soil_temp_c": 8.0
+  },
+  {
+   "date": "2027-04-10",
+   "soil_moisture_pct": 32.0,
+   "soil_temp_c": 9.7
+  },
+  {
+   "date": "2027-04-11",
+   "soil_moisture_pct": 19.1,
+   "soil_temp_c": 8.1
+  },
+  {
+   "date": "2027-04-12",
+   "soil_moisture_pct": 39.0,
+   "soil_temp_c": 10.5
+  },
+  {
+   "date": "2027-04-13",
+   "soil_moisture_pct": 27.4,
+   "soil_temp_c": 9.9
+  },
+  {
+   "date": "2027-04-14",
+   "soil_moisture_pct": 35.8,
+   "soil_temp_c": 9.8
+  },
+  {
+   "date": "2027-04-15",
+   "soil_moisture_pct": 23.1,
+   "soil_temp_c": 9.6
+  },
+  {
+   "date": "2027-04-16",
+   "soil_moisture_pct": 19.2,
+   "soil_temp_c": 8.9
+  },
+  {
+   "date": "2027-04-17",
+   "soil_moisture_pct": 30.1,
+   "soil_temp_c": 10.2
+  },
+  {
+   "date": "2027-04-18",
+   "soil_moisture_pct": 28.0,
+   "soil_temp_c": 9.3
+  },
+  {
+   "date": "2027-04-19",
+   "soil_moisture_pct": 21.9,
+   "soil_temp_c": 9.7
+  },
+  {
+   "date": "2027-04-20",
+   "soil_moisture_pct": 15.5,
+   "soil_temp_c": 10.3
+  },
+  {
+   "date": "2027-04-21",
+   "soil_moisture_pct": 35.2,
+   "soil_temp_c": 10.9
+  },
+  {
+   "date": "2027-04-22",
+   "soil_moisture_pct": 23.2,
+   "soil_temp_c": 11.7
+  },
+  {
+   "date": "2027-04-23",
+   "soil_moisture_pct": 18.5,
+   "soil_temp_c": 10.1
+  },
+  {
+   "date": "2027-04-24",
+   "soil_moisture_pct": 26.8,
+   "soil_temp_c": 11.7
+  },
+  {
+   "date": "2027-04-25",
+   "soil_moisture_pct": 30.2,
+   "soil_temp_c": 11.7
+  },
+  {
+   "date": "2027-04-26",
+   "soil_moisture_pct": 31.2,
+   "soil_temp_c": 12.8
+  },
+  {
+   "date": "2027-04-27",
+   "soil_moisture_pct": 18.7,
+   "soil_temp_c": 12.2
+  },
+  {
+   "date": "2027-04-28",
+   "soil_moisture_pct": 25.4,
+   "soil_temp_c": 11.6
+  },
+  {
+   "date": "2027-04-29",
+   "soil_moisture_pct": 23.5,
+   "soil_temp_c": 12.8
+  },
+  {
+   "date": "2027-04-30",
+   "soil_moisture_pct": 37.4,
+   "soil_temp_c": 14.1
+  },
+  {
+   "date": "2027-05-01",
+   "soil_moisture_pct": 19.7,
+   "soil_temp_c": 13.4
+  },
+  {
+   "date": "2027-05-02",
+   "soil_moisture_pct": 13.3,
+   "soil_temp_c": 11.9
+  },
+  {
+   "date": "2027-05-03",
+   "soil_moisture_pct": 26.3,
+   "soil_temp_c": 14.5
+  },
+  {
+   "date": "2027-05-04",
+   "soil_moisture_pct": 16.5,
+   "soil_temp_c": 14.3
+  },
+  {
+   "date": "2027-05-05",
+   "soil_moisture_pct": 36.7,
+   "soil_temp_c": 13.1
+  },
+  {
+   "date": "2027-05-06",
+   "soil_moisture_pct": 31.4,
+   "soil_temp_c": 14.9
+  },
+  {
+   "date": "2027-05-07",
+   "soil_moisture_pct": 22.4,
+   "soil_temp_c": 14.7
+  },
+  {
+   "date": "2027-05-08",
+   "soil_moisture_pct": 32.6,
+   "soil_temp_c": 14.5
+  },
+  {
+   "date": "2027-05-09",
+   "soil_moisture_pct": 36.0,
+   "soil_temp_c": 15.6
+  }
+ ]
+}

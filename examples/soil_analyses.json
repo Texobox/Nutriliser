@@ -1,0 +1,23 @@
+[
+ {
+  "parcel_ids": [
+   "P-001"
+  ],
+  "sampled_on": "2027-02-20",
+  "lab": "synthetic",
+  "nmin_kg_ha": 35,
+  "som_pct": 2.4,
+  "ph": 6.6
+ },
+ {
+  "parcel_ids": [
+   "P-002",
+   "P-003"
+  ],
+  "sampled_on": "2027-02-20",
+  "lab": "synthetic",
+  "nmin_kg_ha": 45,
+  "som_pct": 1.9,
+  "ph": 6.1
+ }
+]

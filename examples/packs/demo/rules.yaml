@@ -1,0 +1,95 @@
+# DEMO rule pack. Illustrative rules for a fictional jurisdiction "DEMO".
+# They show every rule type and the precedence mechanism. They are NOT real legislation.
+# Real jurisdictions get their own pack, authored from the legal text and reviewed by a domain authority.
+id: demo-rules
+jurisdiction: DEMO
+version: 0.1.0
+valid_from: "2026-01-01"
+rules:
+  - id: demo.manure-n.holding-cap
+    title: Livestock-manure nitrogen cap (holding average)
+    type: holding_annual_cap
+    params: {max_kg_n_per_ha: 170, warn_ratio: 0.9}
+    outcome: block
+    status: example
+    source: {act: "Illustrative – modelled on the 170 kg N/ha cap in Directive 91/676/EEC Annex III"}
+
+  - id: demo.closed.liquid-organic.general
+    title: Closed period for liquid organic fertilisers
+    type: closed_period
+    group: closed.liquid_organic
+    priority: 0
+    applies_to: {fertiliser_classes: [liquid_organic]}
+    params: {from: "11-15", to: "03-01"}
+    outcome: block
+    status: example
+    source: {act: "Illustrative example rule"}
+
+  - id: demo.closed.liquid-organic.altitude-800
+    title: Closed period for liquid organic fertilisers above 800 m
+    type: closed_period
+    group: closed.liquid_organic
+    priority: 10
+    applies_to: {fertiliser_classes: [liquid_organic]}
+    when: {altitude_m_gt: 800}
+    params: {from: "11-01", to: "03-15"}
+    outcome: block
+    status: example
+    source: {act: "Illustrative example rule (location exception)"}
+
+  - id: demo.closed.liquid-organic.green-cover-zone-a
+    title: Shorter closed period on green cover in zone A
+    type: closed_period
+    group: closed.liquid_organic
+    priority: 20
+    applies_to: {fertiliser_classes: [liquid_organic]}
+    when: {municipality_in: [ZONE-A], green_cover: true}
+    params: {from: "12-15", to: "01-15"}
+    outcome: block
+    status: example
+    source: {act: "Illustrative example rule (zone and land-cover exception)"}
+
+  - id: demo.closed.solid-organic.general
+    title: Closed period for solid manure and compost
+    type: closed_period
+    group: closed.solid_organic
+    applies_to: {fertiliser_classes: [solid_organic]}
+    params: {from: "12-01", to: "02-15"}
+    outcome: block
+    status: example
+    source: {act: "Illustrative example rule"}
+
+  - id: demo.closed.mineral-n.general
+    title: Closed period for mineral nitrogen fertilisers
+    type: closed_period
+    group: closed.mineral_n
+    applies_to: {fertiliser_classes: [mineral_n]}
+    params: {from: "10-15", to: "03-01"}
+    outcome: block
+    status: example
+    source: {act: "Illustrative example rule"}
+
+  - id: demo.plan.required-above-reference
+    title: Fertilisation plan required when N exceeds the crop reference value
+    type: plan_required_above_reference
+    params: {}
+    outcome: obligation
+    status: example
+    source: {act: "Illustrative example rule"}
+
+  - id: demo.buffer.watercourse
+    title: Minimum distance to watercourses
+    type: buffer
+    params: {min_distance_m: 15}
+    outcome: warn
+    status: example
+    source: {act: "Illustrative example rule"}
+
+  - id: demo.single-dose.mineral-n
+    title: Maximum single mineral-N dose
+    type: single_dose_max
+    applies_to: {fertiliser_classes: [mineral_n]}
+    params: {max_n_kg_ha: 100}
+    outcome: warn
+    status: example
+    source: {act: "Illustrative example rule"}

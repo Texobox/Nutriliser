@@ -1,0 +1,45 @@
+[
+ {
+  "parcel_id": "P-001",
+  "season": 2027,
+  "applied_on": "2027-03-12",
+  "fertiliser": "CAN 27%",
+  "fertiliser_class": "mineral_n",
+  "quantity": 240,
+  "unit": "kg",
+  "n_kg_ha": 64.8
+ },
+ {
+  "parcel_id": "P-001",
+  "season": 2027,
+  "applied_on": "2027-02-10",
+  "fertiliser": "cattle slurry",
+  "fertiliser_class": "liquid_organic",
+  "quantity": 25,
+  "unit": "m3",
+  "n_kg_ha": 87.5,
+  "from_livestock_manure": true
+ },
+ {
+  "parcel_id": "P-002",
+  "season": 2027,
+  "applied_on": "2027-02-20",
+  "fertiliser": "cattle slurry",
+  "fertiliser_class": "liquid_organic",
+  "quantity": 30,
+  "unit": "m3",
+  "n_kg_ha": 105,
+  "from_livestock_manure": true
+ },
+ {
+  "parcel_id": "P-003",
+  "season": 2027,
+  "applied_on": "2027-04-02",
+  "fertiliser": "cattle manure",
+  "fertiliser_class": "solid_organic",
+  "quantity": 25,
+  "unit": "t",
+  "n_kg_ha": 125,
+  "from_livestock_manure": true
+ }
+]

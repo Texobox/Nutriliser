@@ -1,0 +1,126 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "P-001",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       16.16,
+       46.66
+      ],
+      [
+       16.164,
+       46.66
+      ],
+      [
+       16.164,
+       46.663
+      ],
+      [
+       16.16,
+       46.663
+      ],
+      [
+       16.16,
+       46.66
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "P-001",
+    "holding_id": "H1",
+    "area_ha": 4.2,
+    "municipality": "ZONE-B",
+    "altitude_m": 190,
+    "distance_to_water_m": 120,
+    "soil_type": "loam"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "P-002",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       16.168,
+       46.662
+      ],
+      [
+       16.172,
+       46.662
+      ],
+      [
+       16.172,
+       46.665
+      ],
+      [
+       16.168,
+       46.665
+      ],
+      [
+       16.168,
+       46.662
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "P-002",
+    "holding_id": "H1",
+    "area_ha": 2.8,
+    "municipality": "ZONE-A",
+    "altitude_m": 195,
+    "distance_to_water_m": 10,
+    "soil_type": "sandy loam"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "P-003",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       16.175,
+       46.665
+      ],
+      [
+       16.179000000000002,
+       46.665
+      ],
+      [
+       16.179000000000002,
+       46.668
+      ],
+      [
+       16.175,
+       46.668
+      ],
+      [
+       16.175,
+       46.665
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "P-003",
+    "holding_id": "H1",
+    "area_ha": 1.5,
+    "municipality": "ZONE-C",
+    "altitude_m": 850,
+    "distance_to_water_m": 300,
+    "soil_type": "silt loam"
+   }
+  }
+ ],
+ "note": "SYNTHETIC parcels for lab validation; ids and municipalities are not real."
+}

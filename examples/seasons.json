@@ -1,0 +1,26 @@
+[
+ {
+  "parcel_id": "P-001",
+  "season": 2027,
+  "crop": "winter_wheat",
+  "expected_yield_t_ha": 8.5,
+  "previous_crop": "soybean",
+  "green_cover": false
+ },
+ {
+  "parcel_id": "P-002",
+  "season": 2027,
+  "crop": "maize_grain",
+  "expected_yield_t_ha": 10.0,
+  "previous_crop": "winter_wheat",
+  "green_cover": true
+ },
+ {
+  "parcel_id": "P-003",
+  "season": 2027,
+  "crop": "winter_wheat",
+  "expected_yield_t_ha": 5.5,
+  "previous_crop": "maize_grain",
+  "green_cover": false
+ }
+]

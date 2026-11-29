@@ -1,0 +1,44 @@
+# DEMO model pack (agronomy). Illustrative placeholder values for demos and tests only.
+# Real regions get their own model pack from the official fertilisation method and local calibration.
+id: demo-agronomy
+jurisdiction: DEMO
+version: 0.1.0
+status: placeholder
+crops:
+  winter_wheat:
+    n_uptake_kg_per_t: 25
+    default_nmin_kg_ha: 30
+    n_reference_limit_kg_ha: 180
+    n_credit_to_next_kg_ha: 0
+    dressings:
+      - {share: 0.4, window_from: "03-01", window_to: "03-31"}
+      - {share: 0.4, window_from: "04-01", window_to: "04-30"}
+      - {share: 0.2, window_from: "05-01", window_to: "05-25"}
+  maize_grain:
+    n_uptake_kg_per_t: 22
+    default_nmin_kg_ha: 40
+    n_reference_limit_kg_ha: 200
+    n_credit_to_next_kg_ha: 0
+    dressings:
+      - {share: 0.5, window_from: "04-10", window_to: "05-10"}
+      - {share: 0.5, window_from: "05-25", window_to: "06-20"}
+  soybean:
+    n_uptake_kg_per_t: 0
+    default_nmin_kg_ha: 0
+    n_reference_limit_kg_ha: 40
+    n_credit_to_next_kg_ha: 30
+    dressings: []
+fertilisers:
+  "CAN 27%": {class: mineral_n, n_pct: 27}
+  "cattle slurry": {class: liquid_organic, n_kg_per_m3: 3.5}
+  "cattle manure": {class: solid_organic, n_kg_per_t: 5.0}
+som:
+  topsoil_mass_t_ha: 3900
+  som_to_c_factor: 1.724
+  k_mineralisation: 0.02
+  c_content_of_dm: 0.45
+  humification: {cereal_straw: 0.15, cattle_manure: 0.40, green_manure: 0.20}
+timing:
+  min_soil_temp_c: 5
+  min_soil_moisture_pct: 15
+  max_soil_moisture_pct: 35
